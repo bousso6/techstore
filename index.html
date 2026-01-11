@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Produits Tech Premium</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER CAROUSEL -->
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active text-center text-white d-flex align-items-center"
+     style="height: 100vh; background:url(asset/img3.jpg);background-size: cover;">
+      <div class="container">
+        <h1 class="display-4 fw-bold" style="color: white;">Découvrez l'Innovation Tech</h1>
+        <p class="lead">Les dernières technologies à votre portée. Smartphones, laptops, accessoires premium pour une expérience numérique exceptionnelle.</p>
+        <a href="#produits" class="btn btn-danger btn-lg mt-4">
+          <i class="bi bi-lightning-fill"></i> Découvrir nos produits
+        </a>
+      </div>
+    </div>
+     <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="bg-dark text-white d-flex justify-content-center align-items-center vh-100 text-center" 
+        style="background-image: url(asset/img1.jpg);background-size: cover;">
+          <div class="bg-dark bg-opacity-75 p-4 rounded">
+            <h2 class="display-5" style="color: white;">Découvrez nos produits connectés</h2>
+            <p>Montres, casques, caméras et plus encore !</p>
+          </div>
+        </div>
+      </div>
+       <!-- Slide 3 -->
+      <div class="carousel-item">
+        <div class="bg-dark text-white d-flex justify-content-center align-items-center vh-100 text-center" 
+        style="background-image: url(asset/livraison.jpg);background-size: cover;">
+          <div class="bg-dark bg-opacity-75 p-4 rounded">
+            <h2 class="display-5" style="color: white;">Livraison rapide & service client top</h2>
+            <p>Satisfait ou remboursé 100 %</p>
+          </div>
+        </div>
+    </div>
+  </div>
+
+  <!-- Contrôles (facultatif) -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-bolt me-2"></i>TechStore
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="accueil">Accueil</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="apropos.html">A propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produits">Produits</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#temoignages">Témoignages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Products Section -->
+    <section class="products-section" id="produits">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Nos Produits Phares</h2>
+                <p class="lead text-muted">Une sélection des meilleurs produits tech du marché</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card">
+                        <div class="product-image" style="background: url(asset/smartphone.jpeg); background-size: cover;">
+        
+                        </div>
+                        <div class="card-body product-info">
+                            <h5 class="product-title">Smartphone Pro Max</h5>
+                            <p class="product-description">Le smartphone ultime avec écran OLED 6.7", processeur dernière génération et système photo professionnel.</p>
+                            <div class="product-price">850.000 CFA</div>
+                            <button class="btn btn-add-cart">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card">
+                        <div class="product-image" style="background: url(asset/laptop.jpeg); background-size: cover;">
+                           
+                        </div>
+                        <div class="card-body product-info">
+                            <h5 class="product-title">Laptop Gaming Elite</h5>
+                            <p class="product-description">Ordinateur portable gaming haute performance avec RTX 4070, 32GB RAM et écran 144Hz.</p>
+                            <div class="product-price">1.625.000 CFA</div>
+                            <button class="btn btn-add-cart">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card">
+                        <div class="product-image" style="background: url(asset/casque2.jpeg); background-size: cover;">
+                            
+                        </div>
+                        <div class="card-body product-info">
+                            <h5 class="product-title">Casque Sans Fil Premium</h5>
+                            <p class="product-description">Casque audio sans fil avec réduction de bruit active, autonomie 30h et qualité studio.</p>
+                            <div class="product-price">15.000 CFA</div>
+                            <button class="btn btn-add-cart">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card">
+                        <div class="product-image" style="background: url(asset/montre.jpeg); background-size: cover;">
+                            
+                        </div>
+                        <div class="card-body product-info">
+                            <h5 class="product-title">Montre Connectée Sport</h5>
+                            <p class="product-description">Montre intelligente avec GPS, suivi santé complet et étanchéité 50m.</p>
+                            <div class="product-price">25.000 CFA</div>
+                            <button class="btn btn-add-cart">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card">
+                        <div class="product-image" style="background: url(asset/camera.jpeg); background-size: cover;">
+                            </div>
+                        <div class="card-body product-info" >
+                            <h5 class="product-title">Caméra Action 4K</h5>
+                            <p class="product-description">Caméra d'action ultra-compacte 4K avec stabilisation électronique et résistance aux chocs.</p>
+                            <div class="product-price">100.000 CFA</div>
+                            <button class="btn btn-add-cart">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card">
+                        <div class="product-image" style="background: url(asset/chargeur.jpeg);">
+                            <!-- <i class="fas fa-plug"></i> -->
+                        </div>
+                        <div class="card-body product-info">
+                            <h5 class="product-title">Chargeur Sans Fil Rapide</h5>
+                            <p class="product-description">Station de charge sans fil 3-en-1 compatible smartphone, montre et écouteurs.</p>
+                            <div class="product-price">5.000 CFA</div>
+                            <button class="btn btn-add-cart">
+                                <i class="fas fa-cart-plus me-2"></i>Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="temoignages">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-white">Ce que disent nos clients</h2>
+                <p class="lead text-white-50">Des témoignages authentiques de nos clients satisfaits</p>
+            </div>
+
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">M</div>
+                        <p class="testimonial-text">"Service client exceptionnel et produits de qualité premium. Mon smartphone fonctionne parfaitement depuis 2 ans, je recommande vivement TechStore !"</p>
+                        <div class="testimonial-name">Marie Dubois</div>
+                        <div class="testimonial-role">Développeuse Web</div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">J</div>
+                        <p class="testimonial-text">"Livraison rapide et emballage soigné. Le laptop gaming que j'ai acheté dépasse toutes mes attentes. Parfait pour mes sessions de streaming !"</p>
+                        <div class="testimonial-name">Julien Martin</div>
+                        <div class="testimonial-role">Streamer Gaming</div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">S</div>
+                        <p class="testimonial-text">"Interface intuitive et choix varié. J'ai trouvé tous mes accessoires tech au même endroit. L'équipe est très professionnelle et compétente."</p>
+                        <div class="testimonial-name">Sophie Leroy</div>
+                        <div class="testimonial-role">Chef de Projet Digital</div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">A</div>
+                        <p class="testimonial-text">"Excellent rapport qualité-prix ! Les produits sont authentiques et la garantie étendue m'a donné confiance. Je recommande à tous mes amis."</p>
+                        <div class="testimonial-name">Alexandre Chen</div>
+                        <div class="testimonial-role">Ingénieur Logiciel</div>
+                    </div>
+                </div>
+
+                <div class="carousel-indicators">
+                    <div class="indicator"></div>
+                    <div class="indicator"></div>
+                    <div class="indicator"></div>
+                    <div class="indicator"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact" style="background-color: white ;color: black;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-bolt me-2"></i>TechStore</h5>
+                    <p class="text-muted">Votre partenaire tech de confiance pour tous vos besoins technologiques.</p>
+                    <div class="social-icons d-flex">
+                        <a href="#" class="me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6>Navigation</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#accueil" class="footer-link">Accueil</a></li>
+                        <li><a href="#produits" class="footer-link">Produits</a></li>
+                        <li><a href="#temoignages" class="footer-link">Témoignages</a></li>
+                        <li><a href="#contact" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6>Support</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Livraison</a></li>
+                        <li><a href="#" class="footer-link">Retours</a></li>
+                        <li><a href="#" class="footer-link">Garantie</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h6>Contact</h6>
+                     <p >gayemamebousso749@gmail.com 
+                        <i class="fas fa-envelope me-2"></i>
+                    </p>
+                    <p>+221 76 762 10 28
+                        <i class="fas fa-phone me-2"></i>
+                    </p>
+                    <p>Parcelle Assainie U20 Dakar Sénégal
+                        <i class="fas fa-map-marker-alt me-2"></i>
+                    </p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="text-muted mb-0">&copy; 2025 TechStore. Tous droits réservés.</p>
+            </div>
+        </div>
+        <iframe 
+  src="https://www.google.com/maps?q=Parcelles+Assainies+U20,+Dakar,+Sénégal&output=embed" 
+  width="100%" 
+  height="300" 
+  style="border:0;" 
+  allowfullscreen 
+  loading="lazy">
+</iframe>
+
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
